@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retro Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="crt-overlay"></div>
+    <div class="container">
+        <header>
+            <h1>TIC_TAC_TOE.EXE</h1>
+            <p class="subtitle">SYSTEM READY...</p>
+        </header>
+
+        
+        <section class="setup-container" id="setup">
+            <div class="input-group">
+                <label for="p1-name">PLAYER 1 [X]:</label>
+                <input type="text" id="p1-name" placeholder="ENTER NAME" value="PLAYER 1" autocomplete="off">
+            </div>
+            <div class="input-group">
+                <label for="p2-name">PLAYER 2 [O]:</label>
+                <input type="text" id="p2-name" placeholder="ENTER NAME" value="PLAYER 2" autocomplete="off">
+            </div>
+            <button id="start-btn" class="retro-btn">INITIALIZE_GAME</button>
+        </section>
+
+       
+        <section class="game-container" id="game" style="display: none;">
+            <div class="status-display" id="message">AWAITING INPUT...</div>
+            
+            <div class="board" id="board">
+               
+            </div>
+
+            <button id="restart-btn" class="retro-btn">REBOOT_SYSTEM</button>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
